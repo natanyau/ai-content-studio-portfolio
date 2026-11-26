@@ -15,6 +15,7 @@
 exclude:
   - CLAUDE.md
   - README.md
+  - PRODUCT.md
   - scripts/
   - .claude/          # dot-dir já é ignorado por padrão; listado para deixar a intenção clara
   - .github/          # idem
