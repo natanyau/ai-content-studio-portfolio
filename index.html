@@ -41,7 +41,7 @@
     --paper:#f6f5f3;
     --paper-line:#e2e0dc;
     --paper-ink:#141416;
-    --paper-gray:#7c7c80;
+    --paper-gray:#6a6a6e;
     --accent:#e1262f;
     --accent-soft:#ff4a52;
     --ease:cubic-bezier(.22,1,.36,1);
@@ -204,7 +204,7 @@
   }
   .media:hover .ph .play{transform:scale(1.08);border-color:rgba(255,255,255,.55)}
   .media .ph .play svg{width:20px;height:20px;margin-left:3px;fill:#e8e8ea}
-  .media .ph .cap{font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:#8a8a92}
+  .media .ph .cap{font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:#d0d0d6;text-shadow:0 1px 8px rgba(0,0,0,.6)}
   .media .badge{
     position:absolute;top:16px;left:16px;z-index:4;
     font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:#d6d6da;
@@ -235,11 +235,13 @@
     background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.14) 3px 4px);
     opacity:.35;
   }
-  #home .veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,6,7,.2) 0%,rgba(6,6,7,.55) 100%)}
+  /* top band darkened so the nav and hero-top labels hold 4.5:1 over bright footage */
+  #home .veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,6,7,.62) 0%,rgba(6,6,7,.5) 26%,rgba(6,6,7,.2) 44%,rgba(6,6,7,.55) 100%)}
   #home .hero-top{
     position:absolute;top:clamp(84px,13vh,120px);left:var(--pad);right:var(--pad);z-index:3;
     display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
   }
+  #home .hero-top .eyebrow{color:#e6e6e9}
   #home .hero-top .col p{font-size:.92rem;font-weight:500;color:#e6e6e9;margin-top:8px}
   #home .hero-inner{position:relative;z-index:3;width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad) clamp(70px,11vh,120px)}
   #home .rule{height:1px;background:rgba(255,255,255,.16);width:100%;margin-bottom:26px}
@@ -254,7 +256,7 @@
   #home .scroll-hint{
     /* 60px = faixa do marquee (51px) + folga: o Scroll fica acima dela, nao por cima */
     position:absolute;left:50%;bottom:60px;transform:translateX(-50%);z-index:3;
-    font-size:.6rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gray);
+    font-size:.6rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gray-soft);
     display:flex;flex-direction:column;align-items:center;gap:8px;
   }
   #home .scroll-hint .ln{width:1px;height:34px;background:linear-gradient(180deg,var(--gray),transparent);animation:drop 2.4s var(--ease) infinite}
