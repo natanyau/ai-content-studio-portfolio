@@ -397,6 +397,13 @@
   #contact .ch .lbl{font-size:var(--fs-micro);letter-spacing:.24em;text-transform:uppercase;color:var(--gray);width:104px;flex:none}
   #contact .ch .val{font-size:clamp(1rem,1.3vw,1.3rem);font-weight:600;letter-spacing:-.02em;color:#fff;transition:color .3s var(--ease)}
   #contact .ch .val .arw{color:var(--gray);margin-left:6px}
+  /* phones: label stacks above the value so long values (the email) keep a full line */
+  @media(max-width:520px){
+    #contact .ch{display:grid;grid-template-columns:22px 1fr;column-gap:18px;row-gap:4px;align-items:center}
+    #contact .ch .ico{grid-row:1 / span 2}
+    #contact .ch .lbl{width:auto}
+    #contact .ch .val .arw{white-space:nowrap}
+  }
   #contact .c-right{
     display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;
     border:1px solid var(--line);border-radius:8px;padding:clamp(34px,4vw,52px);background:var(--graphite)}
