@@ -433,7 +433,8 @@
   footer .f-col a:hover{color:#fff}
   footer .f-bot{max-width:var(--maxw);margin:26px auto 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.74rem;letter-spacing:.04em;color:var(--gray)}
   footer .f-bot .slogan{text-transform:uppercase;letter-spacing:.24em}
-  footer .f-bot a{color:var(--gray-soft);text-decoration:underline;text-underline-offset:3px;transition:color .3s var(--ease)}
+  /* padding enlarges the tap area to ~40px without moving the line */
+  footer .f-bot a{display:inline-block;padding:12px 0;margin:-12px 0;color:var(--gray-soft);text-decoration:underline;text-underline-offset:3px;transition:color .3s var(--ease)}
   footer .f-bot a:hover{color:#fff}
 
   /* ---------- responsive ---------- */
@@ -466,6 +467,16 @@
     #home .hero-inner{padding-bottom:clamp(56px,9vh,90px)}
   }
 </style>
+<noscript><style>
+  .media[data-bg="assets/media/who.jpg"]{background-image:url("assets/media/who.jpg")}
+  .media[data-bg="assets/media/philosophy.jpg"]{background-image:url("assets/media/philosophy.jpg")}
+  .media[data-bg="assets/media/crown.jpg"]{background-image:url("assets/media/crown.jpg")}
+  .media[data-bg="assets/fogo/cha.jpg"]{background-image:url("assets/fogo/cha.jpg")}
+  .media[data-bg="assets/Tm-003.jpg"]{background-image:url("assets/Tm-003.jpg")}
+  .media[data-bg="assets/media/case1.jpg"]{background-image:url("assets/media/case1.jpg")}
+  .media[data-bg="assets/media/case2.jpg"]{background-image:url("assets/media/case2.jpg")}
+  .media[data-bg="assets/media/contact.jpg"]{background-image:url("assets/media/contact.jpg")}
+</style></noscript>
 </head>
 
 <body>
@@ -546,7 +557,7 @@
         <div><div class="n">Craft</div><div class="l">Editing &amp; sound</div></div>
       </div>
     </div>
-    <div class="media ph-1 studio-media reveal" data-video="assets/media/who.mp4" data-poster="assets/media/who.jpg" style="background-image:url('assets/media/who.jpg');background-size:cover;background-position:center">
+    <div class="media ph-1 studio-media reveal" data-video="assets/media/who.mp4" data-poster="assets/media/who.jpg" data-bg="assets/media/who.jpg" style="background-size:cover;background-position:center">
       <div class="frameline"></div><div class="grain"></div>
       <div class="badge">Studio Portrait</div>
       <div class="ph"><span class="cap">Studio Reel</span></div>
@@ -556,7 +567,7 @@
 
 <!-- ============ PHILOSOPHY ============ -->
 <section class="section dark" id="philosophy">
-  <div class="media sec-bg" data-video="assets/media/philosophy.mp4" data-poster="assets/media/philosophy.jpg" style="background-image:url('assets/media/philosophy.jpg');background-size:cover;background-position:center"><div class="grain"></div></div>
+  <div class="media sec-bg" data-video="assets/media/philosophy.mp4" data-poster="assets/media/philosophy.jpg" data-bg="assets/media/philosophy.jpg" style="background-size:cover;background-position:center"><div class="grain"></div></div>
   <div class="sec-veil"></div>
   <div class="wrap">
     <div class="eyebrow reveal">Our Philosophy</div>
@@ -605,7 +616,7 @@
 
     <!-- Featured -->
     <div class="featured reveal">
-      <div class="media ph-4 f-media" data-video="assets/media/crown.mp4" data-poster="assets/media/crown.jpg" style="background-image:url('assets/media/crown.jpg');background-size:cover;background-position:center">
+      <div class="media ph-4 f-media" data-video="assets/media/crown.mp4" data-poster="assets/media/crown.jpg" data-bg="assets/media/crown.jpg" style="background-size:cover;background-position:center">
         <div class="frameline"></div><div class="grain"></div>
         <div class="badge">Featured Case</div>
         <div class="ph"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="cap">Crown Reel</span></div>
@@ -624,7 +635,7 @@
 
     <!-- Fogo Featured Case -->
     <div class="featured fogo-featured reveal">
-      <div class="media ph-5 f-media" style="background-image:url('assets/fogo/cha.jpg');background-size:cover;background-position:center">
+      <div class="media ph-5 f-media" data-bg="assets/fogo/cha.jpg" style="background-size:cover;background-position:center">
         <div class="frameline"></div><div class="grain"></div>
         <div class="badge">Featured Case</div>
         <div class="ph"><span class="cap">Fogo Island · Cape Verde</span></div>
@@ -643,7 +654,7 @@
 
     <!-- TM-003 Casa Cavoquinho -->
     <div class="featured tm003-featured reveal">
-      <div class="media ph-2 f-media" style="background-image:url('assets/Tm-003.jpg');background-size:cover;background-position:center 45%">
+      <div class="media ph-2 f-media" data-bg="assets/Tm-003.jpg" style="background-size:cover;background-position:center 45%">
         <div class="frameline"></div><div class="grain"></div>
         <div class="badge">New Featured Case</div>
         <div class="ph"><span class="cap">Paul Valley · Santo Antão</span></div>
@@ -663,7 +674,7 @@
     <!-- Case grid -->
     <div class="case-grid">
       <article class="case-card reveal">
-        <div class="media ph-2 c-media" data-video="assets/media/case1.mp4" data-poster="assets/media/case1.jpg" style="background-image:url('assets/media/case1.jpg');background-size:cover;background-position:center">
+        <div class="media ph-2 c-media" data-video="assets/media/case1.mp4" data-poster="assets/media/case1.jpg" data-bg="assets/media/case1.jpg" style="background-size:cover;background-position:center">
           <div class="frameline"></div><div class="grain"></div>
           <div class="ph"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="cap">Wrangler Reel</span></div>
         </div>
@@ -678,7 +689,7 @@
       </article>
 
       <article class="case-card reveal">
-        <div class="media ph-3 c-media" data-video="assets/media/case2.mp4" data-poster="assets/media/case2.jpg" style="background-image:url('assets/media/case2.jpg');background-size:cover;background-position:center">
+        <div class="media ph-3 c-media" data-video="assets/media/case2.mp4" data-poster="assets/media/case2.jpg" data-bg="assets/media/case2.jpg" style="background-size:cover;background-position:center">
           <div class="frameline"></div><div class="grain"></div>
           <div class="ph"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="cap">Workshop Reel</span></div>
         </div>
@@ -732,7 +743,7 @@
 
 <!-- ============ CONTACT ============ -->
 <section class="section ink" id="contact">
-  <div class="media sec-bg" data-video="assets/media/contact.mp4" data-poster="assets/media/contact.jpg" style="background-image:url('assets/media/contact.jpg');background-size:cover;background-position:center"><div class="grain"></div></div>
+  <div class="media sec-bg" data-video="assets/media/contact.mp4" data-poster="assets/media/contact.jpg" data-bg="assets/media/contact.jpg" style="background-size:cover;background-position:center"><div class="grain"></div></div>
   <div class="sec-veil"></div>
   <div class="wrap grid">
     <div class="c-left reveal">
@@ -840,6 +851,15 @@
       }
     });
   }, {rootMargin:'250px 0px', threshold:.01});
+  // Below-the-fold posters load as they approach the viewport (the hero poster stays inline).
+  const bgObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.style.backgroundImage = `url('${e.target.dataset.bg}')`;
+      bgObs.unobserve(e.target);
+    });
+  }, {rootMargin:'600px 0px'});
+  document.querySelectorAll('.media[data-bg]').forEach(el => bgObs.observe(el));
   document.querySelectorAll('.media[data-video]').forEach(el => vObs.observe(el));
   calm.addEventListener('change', () => {
     if (!calm.matches) return;
