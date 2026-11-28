@@ -827,11 +827,13 @@
     }
     return box._v;
   };
+  // Reduced motion: background loops stay on their poster. "Watch film" still plays on request.
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
   const vObs = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       const box = e.target;
       if (e.isIntersecting) {
-        if (!box.dataset.video) return;
+        if (!box.dataset.video || calm.matches) return;
         mountVideo(box).play().catch(()=>{});
       } else if (box._v) {
         box._v.pause();
@@ -839,6 +841,10 @@
     });
   }, {rootMargin:'250px 0px', threshold:.01});
   document.querySelectorAll('.media[data-video]').forEach(el => vObs.observe(el));
+  calm.addEventListener('change', () => {
+    if (!calm.matches) return;
+    document.querySelectorAll('.media[data-video]').forEach(box => { if (box._v && box._v.loop) box._v.pause(); });
+  });
 
   // "Watch film": plays the card's own video with sound in fullscreen, instead of
   // linking to the .mp4 (no direct file links on the site). Back to the muted loop on exit.
