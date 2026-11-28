@@ -47,6 +47,10 @@
     --ease:cubic-bezier(.22,1,.36,1);
     --maxw:1240px;
     --pad:clamp(22px,6vw,120px);
+    /* type roles: label floor stays >= 11px on every viewport */
+    --fs-micro:.7rem;
+    --fs-label:.72rem;
+    --fs-note:.82rem;
   }
 
   *{margin:0;padding:0;box-sizing:border-box}
@@ -65,11 +69,12 @@
 
   /* ---------- shared type ---------- */
   .eyebrow{
-    font-size:.72rem;font-weight:600;letter-spacing:.28em;
+    font-size:var(--fs-label);font-weight:600;letter-spacing:.28em;
     text-transform:uppercase;color:var(--gray);
   }
   .light .eyebrow{color:var(--paper-gray)}
   h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1;text-wrap:balance}
+  p{text-wrap:pretty}
   .display{font-size:clamp(3rem,9vw,8rem);font-weight:800;letter-spacing:-.05em;line-height:.9}
   .headline{font-size:clamp(2.3rem,5.2vw,4.8rem);font-weight:800;letter-spacing:-.04em;line-height:.99}
   .body{
@@ -204,10 +209,10 @@
   }
   .media:hover .ph .play{transform:scale(1.08);border-color:rgba(255,255,255,.55)}
   .media .ph .play svg{width:20px;height:20px;margin-left:3px;fill:#e8e8ea}
-  .media .ph .cap{font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:#d0d0d6;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+  .media .ph .cap{font-size:var(--fs-micro);letter-spacing:.34em;text-transform:uppercase;color:#d0d0d6;text-shadow:0 1px 8px rgba(0,0,0,.6)}
   .media .badge{
     position:absolute;top:16px;left:16px;z-index:4;
-    font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:#d6d6da;
+    font-size:var(--fs-micro);letter-spacing:.24em;text-transform:uppercase;color:#d6d6da;
     padding:6px 11px;border:1px solid rgba(255,255,255,.2);border-radius:999px;
     background:rgba(0,0,0,.35);backdrop-filter:blur(4px);
   }
@@ -256,7 +261,7 @@
   #home .scroll-hint{
     /* 60px = faixa do marquee (51px) + folga: o Scroll fica acima dela, nao por cima */
     position:absolute;left:50%;bottom:60px;transform:translateX(-50%);z-index:3;
-    font-size:.6rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gray-soft);
+    font-size:var(--fs-micro);letter-spacing:.32em;text-transform:uppercase;color:var(--gray-soft);
     display:flex;flex-direction:column;align-items:center;gap:8px;
   }
   #home .scroll-hint .ln{width:1px;height:34px;background:linear-gradient(180deg,var(--gray),transparent);animation:drop 2.4s var(--ease) infinite}
@@ -280,7 +285,7 @@
   #studio .studio-media{height:min(70vh,640px)}
   #studio .stats{display:flex;gap:clamp(28px,4vw,52px);margin-top:40px;flex-wrap:wrap}
   #studio .stats .n{font-size:2.4rem;font-weight:800;letter-spacing:-.04em}
-  #studio .stats .l{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-gray);margin-top:4px}
+  #studio .stats .l{font-size:var(--fs-micro);letter-spacing:.2em;text-transform:uppercase;color:var(--paper-gray);margin-top:4px}
 
   /* ================= PHILOSOPHY ================= */
   #philosophy{text-align:center}
@@ -310,9 +315,9 @@
   #method .step:last-child{border-right:0}
   #method .step:hover{background:var(--graphite)}
   #method .step .ico{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.3}
-  #method .step .num{font-size:.66rem;letter-spacing:.2em;color:var(--gray)}
+  #method .step .num{font-size:var(--fs-micro);letter-spacing:.2em;color:var(--gray)}
   #method .step .name{font-size:clamp(.95rem,1.1vw,1.12rem);font-weight:700;letter-spacing:-.02em;margin-top:auto}
-  #method .step .desc{font-size:.72rem;line-height:1.5;font-weight:400;color:var(--gray);max-width:18ch}
+  #method .step .desc{font-size:var(--fs-note);line-height:1.5;font-weight:400;color:var(--gray);max-width:22ch}
 
   /* ================= WORK ================= */
   #work .work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(34px,5vh,56px)}
@@ -325,7 +330,7 @@
   .featured .f-info{padding:clamp(30px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
   .featured .f-tag{
     display:inline-flex;align-items:center;gap:12px;margin-bottom:20px;
-    font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gray-soft);
+    font-size:var(--fs-micro);letter-spacing:.22em;text-transform:uppercase;color:var(--gray-soft);
   }
   .featured .f-tag .pill{padding:6px 12px;border:1px solid var(--accent);border-radius:999px;color:#fff;font-weight:600}
   .tm003-featured .f-tag .pill{white-space:nowrap}
@@ -333,7 +338,7 @@
   .featured .f-lede{font-size:clamp(1rem,1.3vw,1.28rem);color:var(--gray-soft);font-weight:500;line-height:1.5;max-width:42ch}
   .featured .f-meta{display:flex;gap:38px;margin:30px 0;flex-wrap:wrap}
   .featured .f-meta .n{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.05em;line-height:.9}
-  .featured .f-meta .l{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gray);margin-top:6px}
+  .featured .f-meta .l{font-size:var(--fs-micro);letter-spacing:.2em;text-transform:uppercase;color:var(--gray);margin-top:6px}
   .featured .btn{align-self:flex-start}
   #work .fogo-featured,#work .tm003-featured{margin-top:clamp(22px,2.6vw,34px)}
 
@@ -345,12 +350,12 @@
   .case-card .c-media{height:clamp(220px,30vh,300px)}
   .case-card .c-body{padding:clamp(24px,2.4vw,34px);display:flex;flex-direction:column;gap:14px}
   .case-card .c-top{display:flex;align-items:center;gap:12px;color:var(--gray)}
-  .case-card .c-top .tag{font-size:.64rem;letter-spacing:.24em;text-transform:uppercase}
+  .case-card .c-top .tag{font-size:var(--fs-micro);letter-spacing:.24em;text-transform:uppercase}
   .case-card .c-top .ln{flex:1;height:1px;background:var(--line)}
   .case-card h4{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.03em;line-height:1}
   .case-card .c-lede{font-size:1.05rem;font-weight:600;color:var(--gray-soft);letter-spacing:-.01em}
   .case-card .blk{margin-top:2px}
-  .case-card .blk .k{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gray);margin-bottom:6px}
+  .case-card .blk .k{font-size:var(--fs-micro);letter-spacing:.22em;text-transform:uppercase;color:var(--gray);margin-bottom:6px}
   .case-card .blk p{font-size:.92rem;line-height:1.6;color:var(--gray-soft)}
   .case-card .c-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:10px;color:var(--gray);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
   .case-card .c-foot svg{width:16px;height:16px;fill:currentColor;stroke:none}
@@ -389,7 +394,7 @@
   #contact a.ch:hover{padding-left:8px}
   #contact a.ch:hover .val{color:var(--accent-soft)}
   #contact .ch .ico{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.4;flex:none}
-  #contact .ch .lbl{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gray);width:104px;flex:none}
+  #contact .ch .lbl{font-size:var(--fs-micro);letter-spacing:.24em;text-transform:uppercase;color:var(--gray);width:104px;flex:none}
   #contact .ch .val{font-size:clamp(1rem,1.3vw,1.3rem);font-weight:600;letter-spacing:-.02em;color:#fff;transition:color .3s var(--ease)}
   #contact .ch .val .arw{color:var(--gray);margin-left:6px}
   #contact .c-right{
@@ -398,7 +403,7 @@
   #contact .c-right .qr-pair{display:flex;gap:clamp(12px,1.4vw,20px);align-items:flex-start}
   #contact .c-right .qr-item{display:flex;flex-direction:column;align-items:center;gap:10px}
   #contact .c-right .qr-item .qr-lbl{
-    font-size:.6rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gray);
+    font-size:var(--fs-micro);font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gray);
     transition:color .3s var(--ease);
   }
   #contact .c-right .qr-item:hover .qr-lbl{color:#fff}
@@ -407,7 +412,7 @@
     display:grid;place-items:center;padding:12px;
   }
   #contact .c-right .qr svg,#contact .c-right .qr img{width:100%;height:100%;object-fit:contain}
-  #contact .c-right .qr-note{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gray);text-align:center}
+  #contact .c-right .qr-note{font-size:var(--fs-micro);letter-spacing:.22em;text-transform:uppercase;color:var(--gray);text-align:center}
   #contact .c-right .btn{width:100%;justify-content:center}
 
   /* ================= FOOTER ================= */
@@ -416,10 +421,10 @@
   footer .f-brand .mark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;margin-bottom:16px}
   footer .f-brand .mono{display:inline-grid;place-items:center;width:32px;height:32px;border:1.5px solid #fff;border-radius:50%;font-size:.74rem}
   footer .f-brand p{color:var(--gray);font-size:.92rem;line-height:1.7;max-width:34ch}
-  footer .f-col h5{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gray);margin-bottom:18px;font-weight:600}
+  footer .f-col h5{font-size:var(--fs-micro);letter-spacing:.24em;text-transform:uppercase;color:var(--gray);margin-bottom:18px;font-weight:600}
   footer .f-col a{display:block;color:var(--gray-soft);font-size:.95rem;padding:7px 0;transition:color .3s var(--ease)}
   footer .f-col a:hover{color:#fff}
-  footer .f-bot{max-width:var(--maxw);margin:26px auto 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.74rem;letter-spacing:.1em;color:var(--gray)}
+  footer .f-bot{max-width:var(--maxw);margin:26px auto 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.74rem;letter-spacing:.04em;color:var(--gray)}
   footer .f-bot .slogan{text-transform:uppercase;letter-spacing:.24em}
   footer .f-bot a{color:var(--gray-soft);text-decoration:underline;text-underline-offset:3px;transition:color .3s var(--ease)}
   footer .f-bot a:hover{color:#fff}
