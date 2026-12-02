@@ -344,7 +344,7 @@
   .featured .f-meta .n{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.05em;line-height:.9}
   .featured .f-meta .l{font-size:var(--fs-micro);letter-spacing:.2em;text-transform:uppercase;color:var(--gray);margin-top:6px}
   .featured .btn{align-self:flex-start}
-  #work .fogo-featured,#work .tm003-featured{margin-top:clamp(22px,2.6vw,34px)}
+  #work .featured + .featured{margin-top:clamp(22px,2.6vw,34px)}
 
   .case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(22px,2.6vw,34px);margin-top:clamp(22px,2.6vw,34px)}
   .case-card{
@@ -616,27 +616,8 @@
       <p class="body reveal">Independent case studies, each with its film, its strategy and the sources behind it.</p>
     </div>
 
-    <!-- Featured -->
-    <div class="featured reveal">
-      <div class="media ph-4 f-media" data-video="assets/media/crown.mp4" data-poster="assets/media/crown.jpg" data-bg="assets/media/crown.jpg" style="background-size:cover;background-position:center">
-        <div class="frameline"></div><div class="grain"></div>
-        <div class="badge">Featured Case</div>
-        <div class="ph"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="cap">Crown Reel</span></div>
-      </div>
-      <div class="f-info">
-        <div class="f-tag"><span class="pill">Featured Industry Case</span> Independent Creative Study</div>
-        <h3>Crown Automotive Sales</h3>
-        <p class="f-lede">How a specialized Jeep parts business could explain its products more clearly through short, AI-assisted content.</p>
-        <div class="f-meta">
-          <div><div class="n">4s</div><div class="l">Animated brand card</div></div>
-          <div><div class="n">Jeep</div><div class="l">Aftermarket industry</div></div>
-        </div>
-        <a href="crown-featured-case.html" class="btn btn-primary">Explore the full case <span class="arw">→</span></a>
-      </div>
-    </div>
-
     <!-- Fogo Featured Case -->
-    <div class="featured fogo-featured reveal">
+    <div class="featured reveal">
       <div class="media ph-5 f-media" data-bg="assets/fogo/cha.jpg" style="background-size:cover;background-position:center">
         <div class="frameline"></div><div class="grain"></div>
         <div class="badge">Featured Case</div>
@@ -670,6 +651,25 @@
           <div><div class="n">Santo Antão</div><div class="l">Cape Verde</div></div>
         </div>
         <a href="tm-003-casa-cavoquinho.html" class="btn btn-primary">Explore the full case <span class="arw">→</span></a>
+      </div>
+    </div>
+
+    <!-- Crown Featured Case -->
+    <div class="featured reveal">
+      <div class="media ph-4 f-media" data-video="assets/media/crown.mp4" data-poster="assets/media/crown.jpg" data-bg="assets/media/crown.jpg" style="background-size:cover;background-position:center">
+        <div class="frameline"></div><div class="grain"></div>
+        <div class="badge">Featured Case</div>
+        <div class="ph"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="cap">Crown Reel</span></div>
+      </div>
+      <div class="f-info">
+        <div class="f-tag"><span class="pill">Featured Industry Case</span> Independent Creative Study</div>
+        <h3>Crown Automotive Sales</h3>
+        <p class="f-lede">How a specialized Jeep parts business could explain its products more clearly through short, AI-assisted content.</p>
+        <div class="f-meta">
+          <div><div class="n">4s</div><div class="l">Animated brand card</div></div>
+          <div><div class="n">Jeep</div><div class="l">Aftermarket industry</div></div>
+        </div>
+        <a href="crown-featured-case.html" class="btn btn-primary">Explore the full case <span class="arw">→</span></a>
       </div>
     </div>
 
