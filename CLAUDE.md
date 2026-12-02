@@ -32,8 +32,8 @@ o que vai ao ar quando o `main` recebe um push.
 | `scripts/carousel-tm002.py` | Carrossel do TM-002 (oficina Jeep). Tira os frames do próprio `case2.mp4` na hora; não grava em `assets/`. |
 | `scripts/carousel-fogo.py` | Carrossel do Fogo. Frames do próprio filme (1080×1920); as imagens de `assets/fogo/` têm 512 px e borram no slide. |
 | `scripts/carousel-crown.py` | Carrossel da Crown. Case de estratégia: usa um frame do cartão de marca e as duas imagens de produto (`assets/images/rt*.png`) sem a faixa do rodapé. |
-| `docs/archive/` | Deck antigo, fora da raiz publicada e marcado `noindex`. Não é mantido. |
-| `_config.yml` | Única função: tirar `CLAUDE.md`, `README.md`, `scripts/` e `.claude/` do site publicado. Não é build. |
+| `docs/archive/` | Deck antigo, fora do site pelo `_config.yml` e marcado `noindex`. Não é mantido. |
+| `_config.yml` | Única função: tirar `CLAUDE.md`, `README.md`, `PRODUCT.md`, `docs/`, `scripts/` e `.claude/` do site publicado. Não é build. |
 | `.claude/mods/timasmotion/` | Plugin `timasmotion` do Claude Code, com tudo o que é do processo: os comandos em `commands/` (`/verificar`, `/olhar`, `/publicar`, `/novo-case <código e nome>`, que leva um case novo do material à prévia e para antes de publicar, e `/carrossel <case>`, que monta o carrossel a partir da página e do filme), a skill `skills/timas-motion-workflow/` com o processo completo e, em `hooks/`, a trava que barra `Edit`, `Write` e comandos de shell que alterem `assets/` (regra 4). Na skill, `references/guia-do-projeto.md` é uma cópia deste arquivo: ao mudar uma regra aqui, copie de novo. `references/perfil-de-voz.md` descreve a voz dos textos, com exemplos dos cases. |
 | `.claude/mods/` | Marketplace local (`timas-mods`). Um hook de `SessionStart` em `.claude/settings.json` instala o `timasmotion` com escopo `local` quando ele falta, inclusive em container novo na nuvem, e remove o antigo `trava-assets`. Vale já na sessão que o instalou. Se a instalação falhar, os comandos somem e o hook avisa; a regra 4 continua valendo. O plugin é lido direto da pasta: depois de editar, `/reload-plugins`. Testes: `claude plugin test .claude/mods/timasmotion`. |
 
