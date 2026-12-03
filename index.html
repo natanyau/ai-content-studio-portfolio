@@ -331,6 +331,14 @@
     background:var(--graphite-2);
   }
   .featured .f-media{position:relative;min-height:300px}
+  /* photo cards: location caption on a bottom scrim, readable over any image */
+  .featured .badge{color:var(--white);background:rgba(10,10,11,.72);border-color:rgba(255,255,255,.26);font-weight:600}
+  .featured .ph-caption{
+    position:absolute;inset:auto 0 0;z-index:2;align-items:flex-start;text-align:left;padding:88px 30px 30px;
+    background:linear-gradient(to top,rgba(10,10,11,.92) 0%,rgba(10,10,11,.74) 45%,rgba(10,10,11,0) 100%);
+  }
+  .featured .ph-caption .cap{display:flex;align-items:center;gap:12px;font-size:.8rem;font-weight:600;letter-spacing:.14em;color:var(--white)}
+  .featured .ph-caption .cap::before{content:"";flex:none;width:22px;height:2px;background:var(--accent)}
   .featured .f-info{padding:clamp(30px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
   .featured .f-tag{
     display:inline-flex;align-items:center;gap:12px;margin-bottom:20px;
@@ -621,7 +629,7 @@
       <div class="media ph-5 f-media" data-bg="assets/fogo/cha.jpg" style="background-size:cover;background-position:center">
         <div class="frameline"></div><div class="grain"></div>
         <div class="badge">Featured Case</div>
-        <div class="ph"><span class="cap">Fogo Island · Cape Verde</span></div>
+        <div class="ph ph-caption"><span class="cap">Fogo Island · Cape Verde</span></div>
       </div>
       <div class="f-info">
         <div class="f-tag"><span class="pill">Featured Creative Case</span> Independent Creative Study</div>
@@ -639,8 +647,8 @@
     <div class="featured tm003-featured reveal">
       <div class="media ph-2 f-media" data-bg="assets/Tm-003.jpg" style="background-size:cover;background-position:center 45%">
         <div class="frameline"></div><div class="grain"></div>
-        <div class="badge">New Featured Case</div>
-        <div class="ph"><span class="cap">Paul Valley · Santo Antão</span></div>
+        <div class="badge">Featured Case</div>
+        <div class="ph ph-caption"><span class="cap">Paul Valley · Santo Antão</span></div>
       </div>
       <div class="f-info">
         <div class="f-tag"><span class="pill">Case TM-003</span> Independent Creative Study</div>
