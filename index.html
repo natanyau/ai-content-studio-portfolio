@@ -333,6 +333,12 @@
   .featured .f-media{position:relative;min-height:300px}
   /* photo cards: location caption on a bottom scrim, readable over any image */
   .featured .badge{color:var(--white);background:rgba(10,10,11,.72);border-color:rgba(255,255,255,.26);font-weight:600}
+  /* watermark: the wide crop hides the one burned into the films and posters */
+  #work .wm{
+    position:absolute;top:22px;right:26px;z-index:4;display:flex;align-items:center;gap:7px;pointer-events:none;
+    font-size:.78rem;font-weight:700;line-height:1;color:var(--white);opacity:.8;text-shadow:0 0 6px rgba(0,0,0,.75),0 1px 2px rgba(0,0,0,.6);
+  }
+  #work .wm span{display:grid;place-items:center;width:18px;height:18px;border:1.5px solid;border-radius:50%;font-size:.6rem;font-weight:800;box-shadow:0 0 6px rgba(0,0,0,.5)}
   .featured .ph-caption{
     position:absolute;inset:auto 0 0;z-index:2;align-items:flex-start;text-align:left;padding:88px 30px 30px;
     background:linear-gradient(to top,rgba(10,10,11,.92) 0%,rgba(10,10,11,.74) 45%,rgba(10,10,11,0) 100%);
@@ -629,6 +635,7 @@
       <div class="media ph-5 f-media" data-bg="assets/fogo/cha.jpg" style="background-size:cover;background-position:center">
         <div class="frameline"></div><div class="grain"></div>
         <div class="badge">Featured Case</div>
+        <div class="wm" aria-hidden="true"><span>T</span>Timas Motion</div>
         <div class="ph ph-caption"><span class="cap">Fogo Island · Cape Verde</span></div>
       </div>
       <div class="f-info">
@@ -648,6 +655,7 @@
       <div class="media ph-2 f-media" data-bg="assets/Tm-003.jpg" style="background-size:cover;background-position:center 45%">
         <div class="frameline"></div><div class="grain"></div>
         <div class="badge">Featured Case</div>
+        <div class="wm" aria-hidden="true"><span>T</span>Timas Motion</div>
         <div class="ph ph-caption"><span class="cap">Paul Valley · Santo Antão</span></div>
       </div>
       <div class="f-info">
@@ -667,6 +675,7 @@
       <div class="media ph-4 f-media" data-video="assets/media/crown.mp4" data-poster="assets/media/crown.jpg" data-bg="assets/media/crown.jpg" style="background-size:cover;background-position:center">
         <div class="frameline"></div><div class="grain"></div>
         <div class="badge">Featured Case</div>
+        <div class="wm" aria-hidden="true"><span>T</span>Timas Motion</div>
         <div class="ph"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="cap">Crown Reel</span></div>
       </div>
       <div class="f-info">
@@ -686,6 +695,7 @@
       <article class="case-card reveal">
         <div class="media ph-2 c-media" data-video="assets/media/case1.mp4" data-poster="assets/media/case1.jpg" data-bg="assets/media/case1.jpg" style="background-size:cover;background-position:center">
           <div class="frameline"></div><div class="grain"></div>
+          <div class="wm" aria-hidden="true"><span>T</span>Timas Motion</div>
           <div class="ph"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="cap">Wrangler Reel</span></div>
         </div>
         <div class="c-body">
@@ -701,6 +711,7 @@
       <article class="case-card reveal">
         <div class="media ph-3 c-media" data-video="assets/media/case2.mp4" data-poster="assets/media/case2.jpg" data-bg="assets/media/case2.jpg" style="background-size:cover;background-position:center">
           <div class="frameline"></div><div class="grain"></div>
+          <div class="wm" aria-hidden="true"><span>T</span>Timas Motion</div>
           <div class="ph"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="cap">Workshop Reel</span></div>
         </div>
         <div class="c-body">
