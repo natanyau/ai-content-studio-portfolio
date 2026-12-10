@@ -25,6 +25,7 @@ o que vai ao ar quando o `main` recebe um push.
 | `assets/` (raiz) | Filme, capa (`Tm-003.jpg`) e preview do TM-003 e o preview do Fogo. Ficaram soltos por histórico; mover quebraria o preview dos links já compartilhados. **Case novo vai em `assets/<case>/`.** |
 | `CNAME` | Domínio próprio do Pages. **Se sumir, o site volta para a URL do github.io e o `robots.txt` deixa de valer.** |
 | `preview.jpg` | Imagem de preview de link (Open Graph), 1200×630. |
+| `logo.png` | Logo 512×512 para o Google (dados estruturados `Organization` no `index.html`). É o favicon renderizado: se a marca mudar, regenere os dois juntos. |
 | `scripts/check.sh` | Verificação pré-publicação. Também roda sozinho no GitHub a cada push (`.github/workflows/check.yml`): erro vira ✗ vermelho no commit, aviso só aparece no resumo da execução. |
 | `scripts/shots.sh` | Screenshots em mobile/tablet/desktop. |
 | `scripts/watermark.sh` | Aplica a marca d'água nos vídeos e regenera os posters. |
